@@ -30,3 +30,7 @@ Python, Jupyter, pandas, NumPy, SciPy, scikit-learn, Matplotlib, Seaborn
 ## Note
 
 Some notebooks read local CSV files that are not included in this repository. To run them, supply the data and update the file paths.
+
+## License
+
+GPL-3.0. See [LICENSE](LICENSE).
