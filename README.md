@@ -33,4 +33,4 @@ Some notebooks read local CSV files that are not included in this repository. To
 
 ## License
 
-GPL-3.0. See [LICENSE](LICENSE).
+This project is licensed under the GPL-3.0 License. See the [LICENSE](LICENSE) file for details.
