@@ -1,4 +1,4 @@
-# Machine Learning Course
+# 🤖 Machine Learning Course
 
 Assignments from my university machine learning course, covering core supervised and unsupervised learning techniques with Python and scikit-learn.
 
